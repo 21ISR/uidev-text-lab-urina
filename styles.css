@@ -14,34 +14,77 @@ body {
 h1,
 h2,
 h3 {
+    font-family: 'Playfair Display', sans-serif;
 }
+
 h1 {
+    text-align: center;
+    text-transform: uppercase;
 }
+
 h2 {
     margin-top: 20px;
+    text-decoration: underline;
 }
+
 h3 {
+    font-style: italic;
 }
+
 p {
+    font-size: 18px;
+    text-indent: 20px;
+    line-height: 1.8;
 }
+
 a {
+    text-decoration: none;
+    color: #1a73e8;
 }
+
 a:hover {
+    color: #e81a1a;
 }
+
 blockquote {
     background: #eee;
     padding: 10px 20px;
     border-left: 5px solid #0077cc;
     margin: 20px 0;
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    color: #383838;
+    line-height: 1.6;
+    word-spacing: 14px;
 }
+
 ul {
     padding-left: 20px;
+    line-height: 2;
+    
 }
+
 pre {
     background: #333;
     padding: 10px;
     border-radius: 5px;
     overflow-x: auto;
+    color: #ffffff;
+    line-height: 2;
 }
 .highlight {
+    background-color: yellow;
+}
+
+.zach {
+    text-decoration: line-through;
+}
+
+.ver {
+    text-transform: uppercase;
+}
+
+.rast {
+    letter-spacing: 4px;
 }
